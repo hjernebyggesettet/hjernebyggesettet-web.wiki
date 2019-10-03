@@ -46,4 +46,6 @@ Prosjektet har følgende mappestuktur:
 
 ## Membranmodell
 
-Membranet til et nevron kan modelleres som et enkelt RC-ledd. Kondensatoren holder på ladning og gjør det mulig å "lade" opp membranet, mens resistoren sørger for at membranet sakte tappes om nevronet ikke mottar aksjonspotensialer hyppig nok.
+Membranet til et nevron kan modelleres som et enkelt RC-ledd. Kondensatoren holder på ladning og gjør det mulig å "lade" opp membranet, mens resistoren sørger for at membranet sakte tappes om nevronet ikke mottar aksjonspotensialer hyppig nok. Man kan lese mer om nevronmodeller [her](https://en.wikipedia.org/wiki/Biological_neuron_model).
+
+
