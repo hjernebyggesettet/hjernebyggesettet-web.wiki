@@ -1,0 +1,1 @@
+Bruker continous deployment (CD) på dette prosjektet. Dette vil si at siste utgave av masterbranchen alltid blir bygget automatisk og publisert til [Github Pages](https://pages.github.com/). Bruker [Travis CI](https://travis-ci.com/) til å faktisk bygge koden. Den er konfigurert til å kjøre automatisk hver gang det tilføres en ny commit til master-branchen.
