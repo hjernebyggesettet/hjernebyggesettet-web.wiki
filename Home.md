@@ -2,6 +2,8 @@
 
 Noenlunde detaljert dokumentasjon av prosjektet og koden.
 
+Ved spørsmål til koden, ikke nøl med på kontakte meg på e-post (<trym@snelt.net>) eller lignende. 
+
 ## Kravspesifikasjon
 
 Det skal bygges en webapplikasjon som lar en bruker bygge opp og modifisere enkle modeller av nevrale nettverk.
